@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2025-01-01T09:05:00Z",
+    "user": "alice",
+    "action": "login",
+    "resource": "dashboard",
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-01-01T09:12:00Z",
+    "user": "bob",
+    "action": "login",
+    "resource": "dashboard",
+    "status": "fail"
+  },
+  {
+    "timestamp": "2025-01-01T09:18:00Z",
+    "user": "bob",
+    "action": "login",
+    "resource": "dashboard",
+    "status": "fail"
+  },
+  {
+    "timestamp": "2025-01-01T10:01:00Z",
+    "user": "alice",
+    "action": "view",
+    "resource": "reports",
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-01-01T10:07:00Z",
+    "user": "charles",
+    "action": "login",
+    "resource": "dashboard",
+    "status": "fail"
+  },
+  {
+    "timestamp": "2025-01-01T10:15:00Z",
+    "user": "alice",
+    "action": "logout",
+    "resource": "dashboard",
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-01-01T11:02:00Z",
+    "user": "bob",
+    "action": "view",
+    "resource": "settings",
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-01-01T11:10:00Z",
+    "user": "charles",
+    "action": "login",
+    "resource": "dashboard",
+    "status": "fail"
+  }
+]
